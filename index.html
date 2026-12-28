@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KGN GROUP | Technology • Gaming • Education</title>
+<meta name="description" content="KGN GROUP – Technology, Gaming, Education, Cyber Safety and Digital Services.">
+<style>
+:root{
+  --navy:#071426;
+  --navy2:#102642;
+  --gold:#d9ad55;
+  --white:#f7f7f7;
+  --muted:#b9c3d1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  background:var(--navy);
+  color:var(--white);
+  line-height:1.7;
+}
+header{
+  position:sticky;top:0;z-index:10;
+  background:#071426f5;
+  border-bottom:1px solid #d9ad5544;
+}
+nav{
+  max-width:1150px;margin:auto;padding:15px 20px;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.logo{font-size:25px;font-weight:900;color:var(--gold)}
+.links{display:flex;gap:17px;align-items:center;flex-wrap:wrap}
+a{color:inherit;text-decoration:none}
+.links a{font-size:14px}
+.links a:hover{color:var(--gold)}
+.lang{
+  background:var(--gold);color:#101010;
+  border:0;padding:9px 13px;border-radius:6px;
+  font-weight:bold;cursor:pointer
+}
+section{padding:75px 20px;scroll-margin-top:75px}
+.container{max-width:1100px;margin:auto}
+.hero{
+  min-height:570px;display:flex;align-items:center;
+  text-align:center;
+  background:linear-gradient(130deg,#071426,#132d4c,#071426);
+}
+.hero h1{
+  color:var(--gold);font-size:clamp(42px,8vw,75px);
+  line-height:1.15;margin-bottom:15px;
+}
+.hero h2{font-size:23px;margin-bottom:12px}
+.hero p{color:var(--muted);max-width:720px;margin:0 auto 25px}
+.btn{
+  display:inline-block;background:var(--gold);
+  color:#101010;padding:12px 22px;
+  border-radius:6px;font-weight:bold;margin:6px
+}
+.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;color:var(--gold)}
+.heading p{color:var(--muted)}
+.about{
+  background:#0b1c31;
+  border:1px solid #d9ad5533;
+  padding:30px;border-radius:12px;
+  text-align:center;max-width:850px;margin:auto
+}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:15px;margin-top:25px
+}
+.stat{
+  padding:20px;background:#132944;border-radius:10px;
+  border:1px solid #d9ad5544
+}
+.stat strong{display:block;color:var(--gold);font-size:25px}
+.cards{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:20px
+}
+.card{
+  background:var(--navy2);padding:25px;
+  border-radius:12px;border:1px solid #d9ad5544;
+  transition:.2s
+}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .symbol{font-size:30px;margin-bottom:10px}
+.card h3{color:var(--gold);margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.projects{background:#0b1c31}
+.project{
+  padding:23px;border:1px solid #d9ad5544;
+  border-radius:10px;background:#102642
+}
+.project h3{color:var(--gold);margin-bottom:8px}
+.contactbox{
+  text-align:center;background:#102642;
+  border:1px solid #d9ad5555;border-radius:12px;
+  padding:35px
+}
+.contactbox p{color:var(--muted);margin:10px 0}
+.email{
+  display:inline-block;color:var(--gold);
+  font-size:clamp(16px,3vw,21px);
+  overflow-wrap:anywhere;margin:10px
+}
+footer{
+  padding:25px 20px;text-align:center;
+  background:#040d19;color:var(--muted);
+  border-top:1px solid #d9ad5544
+}
+footer strong{color:var(--gold)}
+@media(max-width:750px){
+  .cards{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr}
+  .links{gap:10px}
+}
+@media(max-width:480px){
+  .cards{grid-template-columns:1fr}
+  nav{justify-content:center}
+  .links{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+  <div class="logo">KGN GROUP</div>
+  <div class="links">
+    <a href="#home" data-en="Home" data-hi="होम">Home</a>
+    <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+    <a href="#businesses" data-en="Businesses" data-hi="व्यवसाय">Businesses</a>
+    <a href="#projects" data-en="Projects" data-hi="प्रोजेक्ट">Projects</a>
+    <a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a>
+    <button class="lang" onclick="toggleLanguage()">हिंदी</button>
+  </div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+  <h1>KGN GROUP</h1>
+  <h2 data-en="Innovation • Technology • Future"
+      data-hi="नवाचार • तकनीक • भविष्य">
+    Innovation • Technology • Future
+  </h2>
+  <p data-en="One Group. Five Divisions. One Vision. Building digital products, technology and opportunities for the future."
+     data-hi="एक ग्रुप। पाँच विभाग। एक सपना। भविष्य के लिए डिजिटल उत्पाद, तकनीक और अवसर तैयार करना।">
+    One Group. Five Divisions. One Vision. Building digital products, technology and opportunities for the future.
+  </p>
+  <a class="btn" href="#businesses"
+     data-en="Explore Our Businesses" data-hi="हमारे व्यवसाय देखें">
+     Explore Our Businesses
+  </a>
+  <a class="btn outline" href="#contact"
+     data-en="Contact Us" data-hi="संपर्क करें">
+     Contact Us
+  </a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+  <div class="heading">
+    <h2 data-en="About KGN GROUP" data-hi="KGN GROUP के बारे में">About KGN GROUP</h2>
+    <p data-en="Our identity, mission and vision"
+       data-hi="हमारी पहचान, मिशन और विजन">
+       Our identity, mission and vision
+    </p>
+  </div>
+  <div class="about">
+    <p data-en="KGN GROUP is a growing business initiative focused on technology, gaming, education, cyber safety and digital services. Our vision is to create useful digital products and solutions for India and the world."
+       data-hi="KGN GROUP एक उभरती हुई व्यावसायिक पहल है, जिसका ध्यान तकनीक, गेमिंग, शिक्षा, साइबर सुरक्षा और डिजिटल सेवाओं पर है। हमारा उद्देश्य भारत और दुनिया के लिए उपयोगी डिजिटल उत्पाद और समाधान बनाना है।">
+       KGN GROUP is a growing business initiative focused on technology, gaming, education, cyber safety and digital services. Our vision is to create useful digital products and solutions for India and the world.
+    </p>
+    <div class="stats">
+      <div class="stat"><strong>01</strong><span data-en="Unified Group" data-hi="एक समूह">Unified Group</span></div>
+      <div class="stat"><strong>05</strong><span data-en="Business Divisions" data-hi="व्यवसाय विभाग">Business Divisions</span></div>
+      <div class="stat"><strong>Global</strong><span data-en="Future Vision" data-hi="भविष्य का विजन">Future Vision</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="businesses">
+<div class="container">
+  <div class="heading">
+    <h2 data-en="Our Businesses" data-hi="हमारे व्यवसाय">Our Businesses</h2>
+    <p data-en="Five divisions working under one vision"
+       data-hi="एक विजन के अंतर्गत पाँच विभाग">
+       Five divisions working under one vision
+    </p>
+  </div>
+  <div class="cards">
+
+    <div class="card">
+      <div class="symbol">💻</div>
+      <h3>KGN Technologies</h3>
+      <p data-en="Website development, mobile applications, software and technology solutions."
+         data-hi="वेबसाइट डेवलपमेंट, मोबाइल ऐप, सॉफ्टवेयर और तकनीकी समाधान।">
+         Website development, mobile applications, software and technology solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🎮</div>
+      <h3>KGN Gaming</h3>
+      <p data-en="Original mobile games, interactive entertainment and gaming projects."
+         data-hi="मौलिक मोबाइल गेम, मनोरंजन और गेमिंग प्रोजेक्ट।">
+         Original mobile games, interactive entertainment and gaming projects.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">📚</div>
+      <h3>KGN Education</h3>
+      <p data-en="Online learning, educational resources and digital skill development."
+         data-hi="ऑनलाइन शिक्षा, अध्ययन सामग्री और डिजिटल कौशल विकास।">
+         Online learning, educational resources and digital skill development.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🛡️</div>
+      <h3>KGN Cyber Safety</h3>
+      <p data-en="Cyber awareness, online safety education and digital security guidance."
+         data-hi="साइबर जागरूकता, ऑनलाइन सुरक्षा शिक्षा और डिजिटल सुरक्षा मार्गदर्शन।">
+         Cyber awareness, online safety education and digital security guidance.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🌐</div>
+      <h3>KGN Digital Services</h3>
+      <p data-en="Creative digital solutions, online support and business services."
+         data-hi="क्रिएटिव डिजिटल समाधान, ऑनलाइन सहायता और बिजनेस सेवाएँ।">
+         Creative digital solutions, online support and business services.
+      </p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<section class="projects" id="projects">
+<div class="container">
+  <div class="heading">
+    <h2 data-en="Our Projects" data-hi="हमारे प्रोजेक्ट">Our Projects</h2>
+    <p data-en="Ideas and products under development"
+       data-hi="विकास के चरण में हमारे विचार और उत्पाद">
+       Ideas and products under development
+    </p>
+  </div>
+  <div class="cards">
+    <div class="project">
+      <h3>Digital Products</h3>
+      <p data-en="Building useful websites and mobile applications."
+         data-hi="उपयोगी वेबसाइट और मोबाइल एप्लिकेशन बनाना।">
+         Building useful websites and mobile applications.
+      </p>
+    </div>
+    <div class="project">
+      <h3>Gaming Projects</h3>
+      <p data-en="Exploring original and creative mobile gaming ideas."
+         data-hi="नए और रचनात्मक मोबाइल गेमिंग विचारों पर काम करना।">
+         Exploring original and creative mobile gaming ideas.
+      </p>
+    </div>
+    <div class="project">
+      <h3>Learning & Safety</h3>
+      <p data-en="Creating educational and cyber awareness resources."
+         data-hi="शिक्षा और साइबर जागरूकता से जुड़ी सामग्री तैयार करना।">
+         Creating educational and cyber awareness resources.
+      </p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+  <div class="heading">
+    <h2 data-en="Contact KGN GROUP" data-hi="KGN GROUP से संपर्क करें">
+      Contact KGN GROUP
+    </h2>
+    <p data-en="For general enquiries and business communication"
+       data-hi="सामान्य पूछताछ और व्यावसायिक संपर्क के लिए">
+       For general enquiries and business communication
+    </p>
+  </div>
+  <div class="contactbox">
+    <h3 data-en="Let's Connect" data-hi="आइए जुड़ें">Let's Connect</h3>
+    <p data-en="Write to us using our official contact email."
+       data-hi="हमारे आधिकारिक संपर्क ईमेल पर संदेश भेजें।">
+       Write to us using our official contact email.
+    </p>
+    <a class="email" href="mailto:kgn.digital.group@gmail.com">
+      kgn.digital.group@gmail.com
+    </a>
+    <p data-en="KGN GROUP • Innovation • Technology • Future"
+       data-hi="KGN GROUP • नवाचार • तकनीक • भविष्य">
+       KGN GROUP • Innovation • Technology • Future
+    </p>
+  </div>
+</div>
+</section>
+
+<footer>
+  <p><strong>KGN GROUP</strong></p>
+  <p>Technology • Gaming • Education • Cyber Safety • Digital Services</p>
+  <p>© <span id="year"></span> KGN GROUP. All rights reserved.</p>
+</footer>
+
+<script>
+let currentLanguage = "en";
+
+function toggleLanguage(){
+  currentLanguage = currentLanguage === "en" ? "hi" : "en";
+  document.querySelectorAll("[data-en]").forEach(element=>{
+    element.textContent = element.dataset[currentLanguage];
+  });
+  document.querySelector(".lang").textContent =
+    currentLanguage === "en" ? "हिंदी" : "English";
+  document.documentElement.lang = currentLanguage;
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
